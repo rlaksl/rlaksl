@@ -7,7 +7,7 @@
 기술 선택에는 근거를, 구현에는 검증을 남깁니다.<br/>
 서비스가 나뉘고 요청이 몰려도 데이터가 틀어지지 않는 시스템을 만듭니다.
 
-<p><a href="https://rlaksl.github.io/"><img src="https://img.shields.io/badge/Portfolio-rlaksl.github.io-D6EF66?style=flat-square&labelColor=26290E" alt="Portfolio"/></a>&nbsp;&nbsp;&nbsp;<a href="https://github.com/rlaksl/portfolio_hwanhui/wiki"><img src="https://img.shields.io/badge/Technical_Wiki-설계_·_구현_기록-FF8A1F?style=flat-square&labelColor=142438" alt="Technical Wiki"/></a>&nbsp;&nbsp;&nbsp;<a href="mailto:eehiuh@gmail.com"><img src="https://img.shields.io/badge/Email-eehiuh@gmail.com-3182F6?style=flat-square&labelColor=191F28" alt="Email"/></a></p>
+<p><a href="https://rlaksl.github.io/"><img src="https://img.shields.io/badge/Portfolio%E2%80%82%E2%80%8B-rlaksl.github.io-D6EF66?style=flat-square&labelColor=26290E" alt="Portfolio"/></a>&nbsp;&nbsp;&nbsp;<a href="https://github.com/rlaksl/portfolio_hwanhui/wiki"><img src="https://img.shields.io/badge/Technical_Wiki%E2%80%82%E2%80%8B-설계_·_구현_기록-FF8A1F?style=flat-square&labelColor=142438" alt="Technical Wiki"/></a>&nbsp;&nbsp;&nbsp;<a href="mailto:eehiuh@gmail.com"><img src="https://img.shields.io/badge/Email%E2%80%82%E2%80%8B-eehiuh@gmail.com-3182F6?style=flat-square&labelColor=191F28" alt="Email"/></a></p>
 
 <br/>
 
