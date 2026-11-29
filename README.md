@@ -29,7 +29,7 @@
 | 문제 | 결정 | 결과 |
 |---|---|---|
 | 탈퇴 · 비밀번호 변경 뒤에도 기존 토큰이 만료 전까지 통과 | 폐기 시각(Access) · 인증 버전(Refresh)으로 거부 | Gateway에서 기존 토큰 차단 |
-| 폐기와 같은 초에 발급한 정상 토큰도 401 | 규칙(iat ≤ 폐기 시각)은 유지, 발급 초 > 최근 폐기 초 보장 | member 테스트 711개 통과 |
+| 폐기와 같은 초에 발급한 정상 토큰도 401 | 규칙(iat ≤ 폐기 시각)은 유지, 발급 초 > 최근 폐기 초 보장 | member 테스트 711개 통과 (로컬) |
 | 무작위 IV 암호문은 같은 계좌도 비교 불가 | AES-256-GCM으로 복원, HMAC-SHA256 + DB UNIQUE로 비교 | 동시 중복 등록까지 거부 |
 | 거래가 남은 회원의 탈퇴 | 3개 서비스가 모두 허용할 때만 탈퇴 (Fail-closed) | 오류 · 지연 시 거부 |
 
@@ -51,7 +51,7 @@
 
 - **낙관적 잠금** — JPA `@Version`으로 동일 좌석 동시 요청 19,000건 중 성공 1건 · 실패 18,999건 (570.3 TPS, 로컬)
 - **대기열과 입장 제어** — Redis Sorted Set 순서 관리, 동시 입장 1,000명 제한. 정합성은 DB가 담당
-- **테스트 분리** — 동시성과 처리량을 따로 측정. 서로 다른 좌석 10,000건 오류율 0%
+- **테스트 분리** — 동시성과 처리량을 따로 측정. 서로 다른 좌석 10,000건 오류율 0% (로컬)
 
 <br/>
 
@@ -80,23 +80,26 @@
 
 ## 🧭 How I Work
 
-| | |
-|---|---|
-| **근거 기반 기술 선택** | 공식 명세와 소스코드를 확인하고 대안을 비교해 ADR로 기록합니다. |
-| **실패 경로 우선 검토** | 동시성 · 장애 · 타임아웃 · 경계 조건을 재현하고 테스트로 확인합니다. |
-| **개발 초기부터 보안** | 위협 모델링과 민감정보 보호를 설계에 넣고, Hook과 CI로 검사를 자동화합니다. |
-| **AI 활용과 검증 책임** | Claude Code · ChatGPT를 쓰되, 결과는 문서 · 코드 · 테스트로 다시 검증합니다. |
+- **근거 기반 기술 선택** — 공식 명세와 소스코드를 확인하고 대안을 비교해 ADR로 기록합니다.
+- **실패 경로 우선 검토** — 동시성 · 장애 · 타임아웃 · 경계 조건을 재현하고 테스트로 확인합니다.
+- **개발 초기부터 보안** — 위협 모델링과 민감정보 보호를 설계에 넣고, Hook과 CI로 검사를 자동화합니다.
+- **AI 활용과 검증 책임** — Claude Code · ChatGPT · Matt Pocock의 Agent Skills로 요구사항 구체화 · 대안 비교 · 의사결정 기록 절차와 개발 하네스를 구성하고, AI 결과는 공식 명세 · 소스코드 · 실행 테스트로 검증합니다.
 
 <br/>
 
 ## 🧰 Tech Stack
 
-| 분야 | 기술 |
-|---|---|
-| **Backend** | ![Java](https://img.shields.io/badge/Java-007396?style=flat-square&logo=openjdk&logoColor=white) ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white) ![Spring Security](https://img.shields.io/badge/Spring_Security-6DB33F?style=flat-square&logo=springsecurity&logoColor=white) ![JPA](https://img.shields.io/badge/JPA-59666C?style=flat-square&logo=hibernate&logoColor=white) ![MyBatis](https://img.shields.io/badge/MyBatis-DC382D?style=flat-square) |
-| **Data** | ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) ![Oracle](https://img.shields.io/badge/Oracle-F80000?style=flat-square&logo=oracle&logoColor=white) ![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white) ![Kafka](https://img.shields.io/badge/Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white) |
-| **DevOps · Security** | ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white) ![Sigstore](https://img.shields.io/badge/Sigstore-2E2F3E?style=flat-square&logo=sigstore&logoColor=white) |
-| **Test** | ![JUnit5](https://img.shields.io/badge/JUnit5-25A162?style=flat-square&logo=junit5&logoColor=white) ![JMeter](https://img.shields.io/badge/JMeter-D22128?style=flat-square&logo=apachejmeter&logoColor=white) |
+**Backend**  
+![Java](https://img.shields.io/badge/Java-007396?style=flat-square&logo=openjdk&logoColor=white)&nbsp;![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)&nbsp;![Spring Security](https://img.shields.io/badge/Spring_Security-6DB33F?style=flat-square&logo=springsecurity&logoColor=white)&nbsp;![JPA](https://img.shields.io/badge/JPA-59666C?style=flat-square&logo=hibernate&logoColor=white)&nbsp;![MyBatis](https://img.shields.io/badge/MyBatis-DC382D?style=flat-square)
+
+**Data**  
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)&nbsp;![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)&nbsp;![Oracle](https://img.shields.io/badge/Oracle-F80000?style=flat-square&logo=oracle&logoColor=white)&nbsp;![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)&nbsp;![Kafka](https://img.shields.io/badge/Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white)
+
+**DevOps · Security**  
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)&nbsp;![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)&nbsp;![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white)&nbsp;![Sigstore](https://img.shields.io/badge/Sigstore-2E2F3E?style=flat-square&logo=sigstore&logoColor=white)
+
+**Test**  
+![JUnit5](https://img.shields.io/badge/JUnit5-25A162?style=flat-square&logo=junit5&logoColor=white)&nbsp;![JMeter](https://img.shields.io/badge/JMeter-D22128?style=flat-square&logo=apachejmeter&logoColor=white)
 
 <br/>
 
