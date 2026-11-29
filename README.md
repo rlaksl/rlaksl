@@ -7,7 +7,7 @@
 기술 선택에는 근거를, 구현에는 검증을 남깁니다.<br/>
 서비스가 나뉘고 요청이 몰려도 데이터가 틀어지지 않는 시스템을 만듭니다.
 
-<p><a href="https://rlaksl.github.io/"><img src="https://img.shields.io/badge/Portfolio%E2%80%82%E2%80%8B-rlaksl.github.io-D6EF66?style=flat-square&labelColor=26290E" alt="Portfolio"/></a>&nbsp;&nbsp;&nbsp;<a href="https://github.com/rlaksl/portfolio_hwanhui/wiki"><img src="https://img.shields.io/badge/Technical_Wiki%E2%80%82%E2%80%8B-설계_·_구현_기록-FF8A1F?style=flat-square&labelColor=142438" alt="Technical Wiki"/></a>&nbsp;&nbsp;&nbsp;<a href="mailto:eehiuh@gmail.com"><img src="https://img.shields.io/badge/Email%E2%80%82%E2%80%8B-eehiuh@gmail.com-3182F6?style=flat-square&labelColor=191F28" alt="Email"/></a></p>
+<p><a href="https://rlaksl.github.io/"><img src="https://img.shields.io/badge/Portfolio%E2%80%82%E2%80%8B-rlaksl.github.io-D6EF66?style=flat-square&labelColor=26290E" alt="Portfolio"/></a>&nbsp;&nbsp;&nbsp;<a href="https://rlaksl.github.io/assets/portfolio.pdf"><img src="https://img.shields.io/badge/Portfolio%E2%80%82%E2%80%8B-PDF-FF8A1F?style=flat-square&labelColor=142438" alt="Portfolio PDF"/></a>&nbsp;&nbsp;&nbsp;<a href="https://github.com/rlaksl/portfolio_hwanhui/wiki"><img src="https://img.shields.io/badge/Technical_Wiki%E2%80%82%E2%80%8B-설계_·_구현_기록-8FB0D4?style=flat-square&labelColor=142438" alt="Technical Wiki"/></a>&nbsp;&nbsp;&nbsp;<a href="mailto:eehiuh@gmail.com"><img src="https://img.shields.io/badge/Email%E2%80%82%E2%80%8B-eehiuh@gmail.com-3182F6?style=flat-square&labelColor=191F28" alt="Email"/></a></p>
 
 <br/>
 
@@ -22,9 +22,11 @@
 ## 🛠 Projects
 
 ### [REPLANT](https://github.com/prgrms-be-adv-devcourse/beadv8_8_JustCommit_BE) — C2C 식물 거래 플랫폼
-`팀 프로젝트 5인 → 4인` `2026 하반기` `Java` `Spring Boot` `PostgreSQL` `Redis` `Kafka` · [서비스 ↗](https://replant.kro.kr/)
+`팀 프로젝트 5인 → 4인` `2026 하반기` `Java` `Spring Boot` `PostgreSQL` `Redis` `Kafka` · [서비스 ↗](https://replant.kro.kr/) · [개발 기록 ↗](https://shiny-phosphorus-756.notion.site/42758baf23c68023901dcc75be123b4f)
 
 모듈러 모놀리스(Spring Modulith)를 6개 서비스로 나누며 **회원 도메인 · 공통 모듈 · 메시징 모듈**을 맡았습니다.
+
+<img src="assets/msa.svg" width="100%" alt="모듈러 모놀리스의 6개 모듈을 6개 서비스로 분리, Member 담당"/>
 
 | 문제 | 결정 | 결과 |
 |---|---|---|
@@ -36,30 +38,37 @@
 <br/>
 
 ### [금융 인증 API 샌드박스](https://github.com/rlaksl/financial-verification-sandbox) — 모의 금융 인증 API
-`개인 프로젝트` `2026.11 ~ 진행 중` `GitHub Actions` `Rulesets` `Sigstore` `Betterleaks`
+`개인 프로젝트` `2026.11 ~ 진행 중` `GitHub Actions` `Rulesets` `Sigstore` `Betterleaks` · [설계서 ↗](https://shiny-phosphorus-756.notion.site/42258baf23c6800b8452cb6d51025285)
 
 앱 코드보다 먼저 **위협 모델과 개발 보안 체계**를 만들고 있습니다.
 
-- **보안 도구 반입 검증** — 공식 릴리스 → Sigstore 서명 · 릴리스 증명 → 서명된 체크섬 대조 → 고정 해시 확인. macOS · Windows · Linux 3개 플랫폼에서 통과
-- **우회돼도 막히는 구조** — Git Hook → GitHub Actions 재검사 → Rulesets 병합 통제. Hook을 우회해도 CI가 탐지하고 병합을 거부하는 것까지 확인
-- **한계도 기록** — SLSA 빌드 출처, Push Protection 등 검증하지 못한 항목을 따로 관리
+<b>▪&nbsp;보안 도구 반입 검증</b><br/>공식 릴리스 → Sigstore 서명 · 릴리스 증명 → 서명된 체크섬 대조 → 고정 해시 확인. macOS · Windows · Linux 3개 플랫폼에서 통과
+
+<b>▪&nbsp;우회돼도 막히는 구조</b><br/>Git Hook → GitHub Actions 재검사 → Rulesets 병합 통제. Hook을 우회해도 CI가 탐지하고 병합을 거부하는 것까지 확인
+
+<b>▪&nbsp;한계도 기록</b><br/>SLSA 빌드 출처, Push Protection 등 검증하지 못한 항목을 따로 관리
 
 <br/>
 
 ### [공연 티켓 예매 시스템](https://github.com/rlaksl/concert-ticketing-be) — 동시 예약 정합성 검증
 `개인 프로젝트` `2025.12` `Spring Boot` `JPA` `MySQL` `Redis` `WebSocket` `JMeter`
 
-- **낙관적 잠금** — JPA `@Version`으로 동일 좌석 동시 요청 19,000건 중 성공 1건 · 실패 18,999건 (570.3 TPS, 로컬)
-- **대기열과 입장 제어** — Redis Sorted Set 순서 관리, 동시 입장 1,000명 제한. 정합성은 DB가 담당
-- **테스트 분리** — 동시성과 처리량을 따로 측정. 서로 다른 좌석 10,000건 오류율 0% (로컬)
+<img src="assets/seats.svg" width="100%" alt="동일 좌석 동시 요청 19,000건 중 1건만 예약 성공"/>
+
+<b>▪&nbsp;낙관적 잠금</b><br/>JPA <code>@Version</code>으로 동일 좌석 동시 요청 19,000건 중 성공 1건 · 실패 18,999건 (570.3 TPS, 로컬)
+
+<b>▪&nbsp;대기열과 입장 제어</b><br/>Redis Sorted Set 순서 관리, 동시 입장 1,000명 제한. 정합성은 DB가 담당
+
+<b>▪&nbsp;테스트 분리</b><br/>동시성과 처리량을 따로 측정. 서로 다른 좌석 10,000건 오류율 0% (로컬)
 
 <br/>
 
 ### StudyO — 스터디 협업 플랫폼
 `팀 프로젝트 6인 · 팀장` `2025.07 ~ 08` `Spring Boot` `MyBatis` `Oracle` `React` `AWS EC2` · [Frontend](https://github.com/rlaksl/studyO-frontend) · [Backend](https://github.com/rlaksl/studyO-backend)
 
-- 팀장으로 기획 · 디자인 · 풀스택 개발
-- User 1 : N StudyMember N : 1 Study 구조로 **스터디마다 다른 역할**을 갖는 권한 모델 구현
+<b>▪&nbsp;역할</b><br/>팀장으로 기획 · 디자인 · 풀스택 개발
+
+<b>▪&nbsp;스터디 단위 권한 모델</b><br/>User 1 : N StudyMember N : 1 Study 구조로 스터디마다 다른 역할을 갖도록 구현
 
 <br/>
 
@@ -80,10 +89,13 @@
 
 ## 🧭 How I Work
 
-- **근거 기반 기술 선택** — 공식 명세와 소스코드를 확인하고 대안을 비교해 ADR로 기록합니다.
-- **실패 경로 우선 검토** — 동시성 · 장애 · 타임아웃 · 경계 조건을 재현하고 테스트로 확인합니다.
-- **개발 초기부터 보안** — 위협 모델링과 민감정보 보호를 설계에 넣고, Hook과 CI로 검사를 자동화합니다.
-- **AI 활용과 검증 책임** — Claude Code · ChatGPT · Matt Pocock의 Agent Skills로 요구사항 구체화 · 대안 비교 · 의사결정 기록 절차와 개발 하네스를 구성하고, AI 결과는 공식 명세 · 소스코드 · 실행 테스트로 검증합니다.
+<b>01</b>&emsp;<b>근거 기반 기술 선택</b><br/>공식 명세와 소스코드를 확인하고 대안을 비교해 ADR로 기록합니다.
+
+<b>02</b>&emsp;<b>실패 경로 우선 검토</b><br/>동시성 · 장애 · 타임아웃 · 경계 조건을 재현하고 테스트로 확인합니다.
+
+<b>03</b>&emsp;<b>개발 초기부터 보안</b><br/>위협 모델링과 민감정보 보호를 설계에 넣고, Hook과 CI로 검사를 자동화합니다.
+
+<b>04</b>&emsp;<b>AI 활용과 검증 책임</b><br/>Claude Code · ChatGPT · Agent Skills로 요구사항 구체화 · 의사결정 기록 절차와 하네스를 구성하고, 결과는 명세 · 코드 · 테스트로 검증합니다.
 
 <br/>
 
