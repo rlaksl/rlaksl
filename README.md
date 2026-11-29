@@ -1,113 +1,119 @@
-# Hi there 👋
-빠르게 배우고 확실하게 성장하는 신입 개발자 김환희입니다.
-<br/><br/>
-## 📁 **Portfolio:** <small>[여기서 확인하세요!](https://rlaksl.github.io/)</small>
+<div align="center">
+
+# 김환희 · Backend Developer
+
+### 설계하고, 의심하고, 증명합니다.
+
+기술 선택에는 근거를, 구현에는 검증을 남깁니다.<br/>
+서비스가 나뉘고 요청이 몰려도 데이터가 틀어지지 않는 시스템을 만듭니다.
+
+<p><a href="https://rlaksl.github.io/"><img src="https://img.shields.io/badge/Portfolio-rlaksl.github.io-3182F6?style=flat-square" alt="Portfolio"/></a> <a href="https://github.com/rlaksl/portfolio_hwanhui/wiki"><img src="https://img.shields.io/badge/Technical_Wiki-설계_·_구현_기록-191F28?style=flat-square" alt="Technical Wiki"/></a> <a href="mailto:eehiuh@gmail.com"><img src="https://img.shields.io/badge/Email-eehiuh@gmail.com-4E5968?style=flat-square" alt="Email"/></a></p>
 
 <br/>
 
-## 🎓 Education & Training
+| **19,000건** | **6개 서비스** | **3단계** |
+|:---:|:---:|:---:|
+| 동일 좌석 동시 요청 중<br/>중복 예약 0건 | 모듈러 모놀리스 →<br/>MSA 전환 참여 | Git Hook · CI · Rulesets<br/>개발 보안 통제 |
 
-| 기간 | 과정명 | 주요 학습 내용 |
-|------|--------|---------------|
-| **2025.04 -** | **학점은행제 컴퓨터공학 학사과정** | **이수 완료 과목:** 데이터베이스, 자료구조, 알고리즘, 운영체제, 네트워크I, 소프트웨어공학, 시스템프로그래밍, 이산수학, 컴퓨터구조, 네트워크프로그래밍, 데이터통신, 시스템분석설계, C언어I, 인공지능, 윈도우즈프로그래밍I, 멀티미디어개론, 컴퓨터그래픽, 객체지향프로그래밍I, 인터넷보안, 임베디드시스템, 마이크로프로세서I, 컴퓨터네트워크, 컴퓨터시스템 |
-| **2025.01-2025.08** | **프로젝트 기반 풀스택 개발자 취업캠프**<br/>*(더조은컴퓨터아카데미)* | **Backend:** Java *(객체지향, 컬렉션, 예외처리)*, Spring Legacy, Spring Boot<br/>**Database:** Oracle, SQL *(쿼리 작성)*, Supabase *(클라우드 DB 연동)*<br/>**Frontend:** HTML5, CSS3, JavaScript, jQuery, Bootstrap, Tailwind CSS, React<br/>**DevOps:** AWS, Git/GitHub *(버전 관리 및 배포)* |
-| **2024.05-2024.10** | **UI/UX 디자이너 & 웹퍼블리셔 과정**<br/>*(그린컴퓨터아카데미)* | **Design:** Photoshop, Illustrator, Figma *(UI/UX 디자인, 프로토타입)*<br/>**Publishing:** HTML5, CSS3 *(미디어쿼리, 애니메이션)*, JavaScript, jQuery<br/>**Skills:** *반응형 웹사이트 제작, 디자인 시스템 구축, 협업 도구 활용* |
+</div>
 
 <br/>
 
-## 주요 프로젝트
+## 🛠 Projects
 
-### 티켓 예매 시스템 | 개인 프로젝트
-> **동시성 문제를 해결한 공연 티켓 예매 백엔드 프로젝트**  
-> **Tech:** Spring Boot, Spring Security, JPA, MySQL, Redis, JWT, WebSocket  
-> **Features:** Optimistic Locking 기반 좌석 동시성 제어, Redis 대기열 시스템, 실시간 좌석 업데이트  
-> **Test:** 19,000명 동시 요청 시 1명만 예약 성공 (동시성 제어 검증)  
-> **Repository:** [GitHub](https://github.com/rlaksl/concert-ticketing-be.git)
+### [REPLANT](https://github.com/prgrms-be-adv-devcourse/beadv8_8_JustCommit_BE) — C2C 식물 거래 플랫폼
+`팀 프로젝트 5인 → 4인` `2026 하반기` `Java` `Spring Boot` `PostgreSQL` `Redis` `Kafka` · [서비스 ↗](https://replant.kro.kr/)
 
-### 병원 예약 시스템 | 개인 프로젝트
-> **온라인 병원 진료 예약 웹 애플리케이션**  
-> **Tech:** Spring Boot, Spring Data JPA, Oracle, Thymeleaf, TypeScript  
-> **Features:** 진료과별 의사 조회, 예약 가능 시간 자동 계산, 중복 예약 방지  
-> **Repository:** [GitHub](https://github.com/rlaksl/spring-reservation-project.git)
+모듈러 모놀리스(Spring Modulith)를 6개 서비스로 나누며 **회원 도메인 · 공통 모듈 · 메시징 모듈**을 맡았습니다.
 
-### JavaNyang - 자바 학습 퀴즈 플랫폼 | 팀 프로젝트
-> **실시간 대전으로 즐기는 자바 학습**  
-> **Tech:** React, Supabase, PostgreSQL  
-> **Role:** 회원가입, 실시간 대전, 실시간 채팅, 마이페이지 구현  
-> **Repository:** [GitHub](https://github.com/rlaksl/JavaNyang)
-
-### StudyO - 스터디 협업 플랫폼 | 팀 프로젝트
-> **스터디 모집부터 일정 관리까지 올인원 협업 플랫폼**  
-> **Tech:** Spring Boot, React, Oracle, AWS  
-> **Role:** 팀장, 권한 기반 스터디 대시보드 관리 시스템 구현  
-> **Repository:** [Frontend](https://github.com/rlaksl/studyO-frontend) | [Backend](https://github.com/rlaksl/studyO-backend)
-
-### M-MALL - 전자상거래 플랫폼 | 팀 프로젝트
-> **현대카드 M몰 모티브 쇼핑몰**  
-> **Tech:** React, Supabase, PostgreSQL, GitHub Actions  
-> **Role:** 기획/디자인, 로그인/회원가입, 검색/리뷰 시스템, 관리자 페이지(콘텐츠/카테고리 관리)  
-> **Repository:** [GitHub](https://github.com/MMALL-Dev-Project/M-MALL)
+| 문제 | 결정 | 결과 |
+|---|---|---|
+| 탈퇴 · 비밀번호 변경 뒤에도 기존 토큰이 만료 전까지 통과 | 폐기 시각(Access) · 인증 버전(Refresh)으로 거부 | Gateway에서 기존 토큰 차단 |
+| 폐기와 같은 초에 발급한 정상 토큰도 401 | 규칙(iat ≤ 폐기 시각)은 유지, 발급 초 > 최근 폐기 초 보장 | member 테스트 711개 통과 |
+| 무작위 IV 암호문은 같은 계좌도 비교 불가 | AES-256-GCM으로 복원, HMAC-SHA256 + DB UNIQUE로 비교 | 동시 중복 등록까지 거부 |
+| 거래가 남은 회원의 탈퇴 | 3개 서비스가 모두 허용할 때만 탈퇴 (Fail-closed) | 오류 · 지연 시 거부 |
 
 <br/>
 
-## Languages and Tools
+### [금융 인증 API 샌드박스](https://github.com/rlaksl/financial-verification-sandbox) — 모의 금융 인증 API
+`개인 프로젝트` `2026.11 ~ 진행 중` `GitHub Actions` `Rulesets` `Sigstore` `Betterleaks`
 
-### Backend Development
-<p align="left">
-  <img src="https://img.shields.io/badge/Java-007396?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java"/>
-  <img src="https://img.shields.io/badge/Spring-6DB33F?style=for-the-badge&logo=spring&logoColor=white" alt="Spring"/>
-  <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=spring-boot&logoColor=white" alt="Spring Boot"/>
-  <img src="https://img.shields.io/badge/Spring_Security-6DB33F?style=for-the-badge&logo=springsecurity&logoColor=white" alt="Spring Security"/>
-  <img src="https://img.shields.io/badge/Spring_Data_JPA-6DB33F?style=for-the-badge&logo=spring&logoColor=white" alt="Spring Data JPA"/>
-  <img src="https://img.shields.io/badge/MyBatis-DC382D?style=for-the-badge&logo=mybatis&logoColor=white" alt="MyBatis"/>
-  <img src="https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white" alt="JWT"/>
-  <img src="https://img.shields.io/badge/JSP-007396?style=for-the-badge&logo=openjdk&logoColor=white" alt="JSP"/>
-  <img src="https://img.shields.io/badge/JDBC-007396?style=for-the-badge&logo=openjdk&logoColor=white" alt="JDBC"/>
-</p>
+앱 코드보다 먼저 **위협 모델과 개발 보안 체계**를 만들고 있습니다.
 
-### Frontend Development
-<p align="left">
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5"/>
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3"/>
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript"/>
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript"/>
-  <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black" alt="React"/>
-  <img src="https://img.shields.io/badge/jQuery-0769AD?style=for-the-badge&logo=jquery&logoColor=white" alt="jQuery"/>
-  <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white" alt="Bootstrap"/>
-  <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" alt="Tailwind CSS"/>
-</p>
+- **보안 도구 반입 검증** — 공식 릴리스 → Sigstore 서명 · 릴리스 증명 → 서명된 체크섬 대조 → 고정 해시 확인. macOS · Windows · Linux 3개 플랫폼에서 통과
+- **우회돼도 막히는 구조** — Git Hook → GitHub Actions 재검사 → Rulesets 병합 통제. Hook을 우회해도 CI가 탐지하고 병합을 거부하는 것까지 확인
+- **한계도 기록** — SLSA 빌드 출처, Push Protection 등 검증하지 못한 항목을 따로 관리
 
-### Database & Cache
-<p align="left">
-  <img src="https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white" alt="Oracle"/>
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL"/>
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
-  <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" alt="Redis"/>
-  <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white" alt="Supabase"/>
-  <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white" alt="AWS"/>
-</p>
+<br/>
 
-### Tools & DevOps
-<p align="left">
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions"/>
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker"/>
-  <img src="https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white" alt="Jira"/>
-  <img src="https://img.shields.io/badge/IntelliJ_IDEA-000000?style=for-the-badge&logo=intellij-idea&logoColor=white" alt="IntelliJ IDEA"/>
-  <img src="https://img.shields.io/badge/Eclipse-2C2255?style=for-the-badge&logo=eclipse&logoColor=white" alt="Eclipse"/>
-  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white" alt="VS Code"/>
-</p>
+### [공연 티켓 예매 시스템](https://github.com/rlaksl/concert-ticketing-be) — 동시 예약 정합성 검증
+`개인 프로젝트` `2025.12` `Spring Boot` `JPA` `MySQL` `Redis` `WebSocket` `JMeter`
 
-### Design Tools
-<p align="left">
-  <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" alt="Figma"/>
-  <img src="https://img.shields.io/badge/Adobe_Illustrator-FF9A00?style=for-the-badge&logo=adobe-illustrator&logoColor=white" alt="Illustrator"/>
-  <img src="https://img.shields.io/badge/Adobe_Photoshop-31A8FF?style=for-the-badge&logo=adobe-photoshop&logoColor=white" alt="Photoshop"/>
-</p>
-</br>
+- **낙관적 잠금** — JPA `@Version`으로 동일 좌석 동시 요청 19,000건 중 성공 1건 · 실패 18,999건 (570.3 TPS, 로컬)
+- **대기열과 입장 제어** — Redis Sorted Set 순서 관리, 동시 입장 1,000명 제한. 정합성은 DB가 담당
+- **테스트 분리** — 동시성과 처리량을 따로 측정. 서로 다른 좌석 10,000건 오류율 0%
 
-## GitHub Stats
-![GitHub Stats](https://github-stats-extended.vercel.app/api/top-langs?username=rlaksl&layout=donut&langs_count=5&theme=flag-india)
-![GitHub Stats](https://github-stats-extended.vercel.app/api?username=rlaksl&rank_icon=github&custom_title=GitHub%20Stats&show_icons=true&include_all_commits=true&theme=flag-india)
+<br/>
 
+### StudyO — 스터디 협업 플랫폼
+`팀 프로젝트 6인 · 팀장` `2025.07 ~ 08` `Spring Boot` `MyBatis` `Oracle` `React` `AWS EC2` · [Frontend](https://github.com/rlaksl/studyO-frontend) · [Backend](https://github.com/rlaksl/studyO-backend)
+
+- 팀장으로 기획 · 디자인 · 풀스택 개발
+- User 1 : N StudyMember N : 1 Study 구조로 **스터디마다 다른 역할**을 갖는 권한 모델 구현
+
+<br/>
+
+<details>
+<summary><b>이전 프로젝트 4개 보기</b></summary>
+<br/>
+
+| 프로젝트 | 기간 · 기술 | 내용 |
+|---|---|---|
+| [병원 예약 시스템](https://github.com/rlaksl/spring-reservation-project) | 2025.11–12 · Spring Boot · JPA · Oracle | 운영 시간을 설정으로 분리, 30분 단위 예약 가능 시간 계산 · 중복 예약 방지 |
+| [M-MALL](https://github.com/MMALL-Dev-Project/M-MALL) | 2025.09–10 · React · Supabase | 로그인 · 회원가입, 검색 · 리뷰, 관리자 페이지, 배포 환경별 이메일 인증 흐름 개선 |
+| [JavaNyang](https://github.com/rlaksl/JavaNyang) | 2025.05–07 · React · Supabase | 회원가입, 실시간 퀴즈 대전 · 채팅, 게임 상태 동기화 |
+| [RocketBookstore](https://github.com/rlaksl/RocketBookstore) | 2025.03–04 · JSP · Oracle | 관리자 페이지와 재고관리 기능 |
+
+</details>
+
+<br/>
+
+## 🧭 How I Work
+
+| | |
+|---|---|
+| **근거 기반 기술 선택** | 공식 명세와 소스코드를 확인하고 대안을 비교해 ADR로 기록합니다. |
+| **실패 경로 우선 검토** | 동시성 · 장애 · 타임아웃 · 경계 조건을 재현하고 테스트로 확인합니다. |
+| **개발 초기부터 보안** | 위협 모델링과 민감정보 보호를 설계에 넣고, Hook과 CI로 검사를 자동화합니다. |
+| **AI 활용과 검증 책임** | Claude Code · ChatGPT를 쓰되, 결과는 문서 · 코드 · 테스트로 다시 검증합니다. |
+
+<br/>
+
+## 🧰 Tech Stack
+
+| 분야 | 기술 |
+|---|---|
+| **Backend** | ![Java](https://img.shields.io/badge/Java-007396?style=flat-square&logo=openjdk&logoColor=white) ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white) ![Spring Security](https://img.shields.io/badge/Spring_Security-6DB33F?style=flat-square&logo=springsecurity&logoColor=white) ![JPA](https://img.shields.io/badge/JPA-59666C?style=flat-square&logo=hibernate&logoColor=white) ![MyBatis](https://img.shields.io/badge/MyBatis-DC382D?style=flat-square) |
+| **Data** | ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) ![Oracle](https://img.shields.io/badge/Oracle-F80000?style=flat-square&logo=oracle&logoColor=white) ![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white) ![Kafka](https://img.shields.io/badge/Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white) |
+| **DevOps · Security** | ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white) ![Sigstore](https://img.shields.io/badge/Sigstore-2E2F3E?style=flat-square&logo=sigstore&logoColor=white) |
+| **Test** | ![JUnit5](https://img.shields.io/badge/JUnit5-25A162?style=flat-square&logo=junit5&logoColor=white) ![JMeter](https://img.shields.io/badge/JMeter-D22128?style=flat-square&logo=apachejmeter&logoColor=white) |
+
+<br/>
+
+## 🎓 Education
+
+| 기간 | 과정 |
+|---|---|
+| 2026.09‑11 | **프로그래머스 데브코스 심화** · Spring AI와 MSA를 활용한 백엔드 개발 |
+| 2025.04~ | **학점은행제 컴퓨터공학 학사과정** (진행 중) · 데이터베이스 · 자료구조 · 알고리즘 · 운영체제 · 컴퓨터네트워크 등 23과목 이수 |
+| 2025.01‑08 | **프로젝트 기반 풀스택 개발자 취업캠프** · 더조은컴퓨터아카데미 |
+| 2022.09~ | **한국방송통신대학교 법학과** (재학 중) |
+
+<br/>
+
+<div align="center">
+
+<img height="165" src="https://github-stats-extended.vercel.app/api?username=rlaksl&rank_icon=github&custom_title=GitHub%20Stats&show_icons=true&include_all_commits=true&theme=flag-india" alt="GitHub Stats"/>
+<img height="165" src="https://github-stats-extended.vercel.app/api/top-langs?username=rlaksl&layout=donut&langs_count=5&theme=flag-india" alt="Top Languages"/>
+
+</div>
