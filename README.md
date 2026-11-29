@@ -100,7 +100,7 @@
 
 <br/>
 
-## Tech Stack
+## ⚙️ Tech Stack
 
 <code>Backend</code>&emsp;&nbsp;<img align="absmiddle" src="https://img.shields.io/badge/Java-007396?style=flat-square&logo=openjdk&logoColor=white" alt="Java"/>&nbsp;&nbsp;<img align="absmiddle" src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" alt="Spring Boot"/>&nbsp;&nbsp;<img align="absmiddle" src="https://img.shields.io/badge/Spring_Security-6DB33F?style=flat-square&logo=springsecurity&logoColor=white" alt="Spring Security"/>&nbsp;&nbsp;<img align="absmiddle" src="https://img.shields.io/badge/JPA-59666C?style=flat-square&logo=hibernate&logoColor=white" alt="JPA"/>&nbsp;&nbsp;<img align="absmiddle" src="https://img.shields.io/badge/MyBatis-DC382D?style=flat-square" alt="MyBatis"/>
 
@@ -119,6 +119,8 @@
 <img src="assets/spacer.svg" width="1" height="34" align="absbottom" alt=""/>**학점은행제 컴퓨터공학 학사과정**&emsp;<sub>2025.04 ~ 진행 중</sub><br/>데이터베이스 · 자료구조 · 알고리즘 · 운영체제 · 컴퓨터네트워크 등 23과목 이수
 
 <img src="assets/spacer.svg" width="1" height="34" align="absbottom" alt=""/>**프로젝트 기반 풀스택 개발자 취업캠프**&emsp;<sub>2025.01–08 · 더조은컴퓨터아카데미</sub><br/>Java · Spring Boot · Oracle 백엔드 개발, React 프론트엔드, AWS 배포
+
+<br/>
 
 <br/>
 
