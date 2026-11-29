@@ -63,8 +63,8 @@
 
 <br/>
 
-### StudyO — 스터디 협업 플랫폼
-`팀 프로젝트 6인 · 팀장` `2025.07 ~ 08` `Spring Boot` `MyBatis` `Oracle` `React` `AWS EC2` · [Frontend](https://github.com/rlaksl/studyO-frontend) · [Backend](https://github.com/rlaksl/studyO-backend)
+### [StudyO](https://github.com/rlaksl/studyO-backend) — 스터디 협업 플랫폼
+`팀 프로젝트 6인 · 팀장` `2025.07 ~ 08` `Spring Boot` `MyBatis` `Oracle` `React` `AWS EC2` · [Frontend ↗](https://github.com/rlaksl/studyO-frontend)
 
 <b>▪&nbsp;역할</b><br/>팀장으로 기획 · 디자인 · 풀스택 개발
 
@@ -76,12 +76,13 @@
 <summary><b>이전 프로젝트 4개 보기</b></summary>
 <br/>
 
-| 프로젝트 | 기간 · 기술 | 내용 |
-|---|---|---|
-| [병원 예약 시스템](https://github.com/rlaksl/spring-reservation-project) | 2025.11–12 · Spring Boot · JPA · Oracle | 운영 시간을 설정으로 분리, 30분 단위 예약 가능 시간 계산 · 중복 예약 방지 |
-| [M-MALL](https://github.com/MMALL-Dev-Project/M-MALL) | 2025.09–10 · React · Supabase | 로그인 · 회원가입, 검색 · 리뷰, 관리자 페이지, 배포 환경별 이메일 인증 흐름 개선 |
-| [JavaNyang](https://github.com/rlaksl/JavaNyang) | 2025.05–07 · React · Supabase | 회원가입, 실시간 퀴즈 대전 · 채팅, 게임 상태 동기화 |
-| [RocketBookstore](https://github.com/rlaksl/RocketBookstore) | 2025.03–04 · JSP · Oracle | 관리자 페이지와 재고관리 기능 |
+&emsp;**병원 예약 시스템**&emsp;<sub>2025.11–12 · Spring Boot · JPA · Oracle</sub><br/>&emsp;운영 시간을 설정으로 분리, 30분 단위 예약 가능 시간 계산 · 중복 예약 방지<br/>&emsp;<sub>[GitHub ↗](https://github.com/rlaksl/spring-reservation-project)</sub>
+
+&emsp;**M-MALL**&emsp;<sub>2025.09–10 · React · Supabase</sub><br/>&emsp;로그인 · 회원가입, 검색 · 리뷰, 관리자 페이지, 배포 환경별 이메일 인증 흐름 개선<br/>&emsp;<sub>[GitHub ↗](https://github.com/MMALL-Dev-Project/M-MALL) · [결과보기 ↗](https://mmall-dev-project.github.io/M-MALL/)</sub>
+
+&emsp;**JavaNyang**&emsp;<sub>2025.05–07 · React · Supabase</sub><br/>&emsp;회원가입, 실시간 퀴즈 대전 · 채팅, 게임 상태 동기화<br/>&emsp;<sub>[GitHub ↗](https://github.com/rlaksl/JavaNyang) · [결과보기 ↗](https://hyunsuplee.github.io/JavaNyang/)</sub>
+
+&emsp;**RocketBookstore**&emsp;<sub>2025.03–04 · JSP · Oracle</sub><br/>&emsp;관리자 페이지와 재고관리 기능<br/>&emsp;<sub>[GitHub ↗](https://github.com/rlaksl/RocketBookstore)</sub>
 
 </details>
 
@@ -89,13 +90,13 @@
 
 ## 🧭 How I Work
 
-<b>01</b>&emsp;<b>근거 기반 기술 선택</b><br/>공식 명세와 소스코드를 확인하고 대안을 비교해 ADR로 기록합니다.
+<b>01</b>&emsp;<b>근거 기반 기술 선택</b><br/>&emsp;&emsp;공식 명세와 소스코드를 확인하고 대안을 비교해 ADR로 기록합니다.
 
-<b>02</b>&emsp;<b>실패 경로 우선 검토</b><br/>동시성 · 장애 · 타임아웃 · 경계 조건을 재현하고 테스트로 확인합니다.
+<b>02</b>&emsp;<b>실패 경로 우선 검토</b><br/>&emsp;&emsp;동시성 · 장애 · 타임아웃 · 경계 조건을 재현하고 테스트로 확인합니다.
 
-<b>03</b>&emsp;<b>개발 초기부터 보안</b><br/>위협 모델링과 민감정보 보호를 설계에 넣고, Hook과 CI로 검사를 자동화합니다.
+<b>03</b>&emsp;<b>개발 초기부터 보안</b><br/>&emsp;&emsp;위협 모델링과 민감정보 보호를 설계에 넣고, Hook과 CI로 검사를 자동화합니다.
 
-<b>04</b>&emsp;<b>AI 활용과 검증 책임</b><br/>Claude Code · ChatGPT · Agent Skills로 요구사항 구체화 · 의사결정 기록 절차와 하네스를 구성하고, 결과는 명세 · 코드 · 테스트로 검증합니다.
+<b>04</b>&emsp;<b>AI 활용과 검증 책임</b><br/>&emsp;&emsp;Claude Code · Agent Skills로 하네스를 구성하고, 결과는 명세 · 코드 · 테스트로 검증합니다.
 
 <br/>
 
@@ -110,11 +111,11 @@
 
 ## 🎓 Education
 
-| 기간 | 과정 |
-|---|---|
-| 2026.09‑11 | **프로그래머스 데브코스 심화** · Spring AI와 MSA를 활용한 백엔드 개발 |
-| 2025.04~ | **학점은행제 컴퓨터공학 학사과정** (진행 중) · 데이터베이스 · 자료구조 · 알고리즘 · 운영체제 · 컴퓨터네트워크 등 23과목 이수 |
-| 2025.01‑08 | **프로젝트 기반 풀스택 개발자 취업캠프** · 더조은컴퓨터아카데미 |
+**프로그래머스 데브코스 심화**&emsp;<sub>2026.09–11</sub><br/>Spring AI와 MSA를 활용한 백엔드 개발
+
+**학점은행제 컴퓨터공학 학사과정**&emsp;<sub>2025.04 ~ 진행 중</sub><br/>데이터베이스 · 자료구조 · 알고리즘 · 운영체제 · 컴퓨터네트워크 등 23과목 이수
+
+**프로젝트 기반 풀스택 개발자 취업캠프**&emsp;<sub>2025.01–08 · 더조은컴퓨터아카데미</sub><br/>Java · Spring Boot · Oracle 백엔드 개발, React 프론트엔드, AWS 배포
 
 <br/>
 
