@@ -100,15 +100,15 @@
 
 <br/>
 
-## 🧰 Tech Stack
+## Tech Stack
 
-<code>Backend</code>&emsp;&nbsp;<img align="absmiddle" src="https://img.shields.io/badge/Java-007396?style=flat-square&logo=openjdk&logoColor=white" alt="Java"/>&nbsp;<img align="absmiddle" src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" alt="Spring Boot"/>&nbsp;<img align="absmiddle" src="https://img.shields.io/badge/Spring_Security-6DB33F?style=flat-square&logo=springsecurity&logoColor=white" alt="Spring Security"/>&nbsp;<img align="absmiddle" src="https://img.shields.io/badge/JPA-59666C?style=flat-square&logo=hibernate&logoColor=white" alt="JPA"/>&nbsp;<img align="absmiddle" src="https://img.shields.io/badge/MyBatis-DC382D?style=flat-square" alt="MyBatis"/>
+<code>Backend</code>&emsp;&nbsp;<img align="absmiddle" src="https://img.shields.io/badge/Java-007396?style=flat-square&logo=openjdk&logoColor=white" alt="Java"/>&nbsp;&nbsp;<img align="absmiddle" src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" alt="Spring Boot"/>&nbsp;&nbsp;<img align="absmiddle" src="https://img.shields.io/badge/Spring_Security-6DB33F?style=flat-square&logo=springsecurity&logoColor=white" alt="Spring Security"/>&nbsp;&nbsp;<img align="absmiddle" src="https://img.shields.io/badge/JPA-59666C?style=flat-square&logo=hibernate&logoColor=white" alt="JPA"/>&nbsp;&nbsp;<img align="absmiddle" src="https://img.shields.io/badge/MyBatis-DC382D?style=flat-square" alt="MyBatis"/>
 
-<code>Data&nbsp;&nbsp;&nbsp;</code>&emsp;&nbsp;<img align="absmiddle" src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL"/>&nbsp;<img align="absmiddle" src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL"/>&nbsp;<img align="absmiddle" src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white" alt="Redis"/>&nbsp;<img align="absmiddle" src="https://img.shields.io/badge/Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white" alt="Kafka"/>
+<code>Data&nbsp;&nbsp;&nbsp;</code>&emsp;&nbsp;<img align="absmiddle" src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL"/>&nbsp;&nbsp;<img align="absmiddle" src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL"/>&nbsp;&nbsp;<img align="absmiddle" src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white" alt="Redis"/>&nbsp;&nbsp;<img align="absmiddle" src="https://img.shields.io/badge/Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white" alt="Kafka"/>
 
-<code>DevOps&nbsp;</code>&emsp;&nbsp;<img align="absmiddle" src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker"/>&nbsp;<img align="absmiddle" src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions"/>&nbsp;<img align="absmiddle" src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white" alt="AWS"/>&nbsp;<img align="absmiddle" src="https://img.shields.io/badge/Sigstore-2E2F3E?style=flat-square&logo=sigstore&logoColor=white" alt="Sigstore"/>
+<code>DevOps&nbsp;</code>&emsp;&nbsp;<img align="absmiddle" src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker"/>&nbsp;&nbsp;<img align="absmiddle" src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions"/>&nbsp;&nbsp;<img align="absmiddle" src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white" alt="AWS"/>&nbsp;&nbsp;<img align="absmiddle" src="https://img.shields.io/badge/Sigstore-2E2F3E?style=flat-square&logo=sigstore&logoColor=white" alt="Sigstore"/>
 
-<code>Test&nbsp;&nbsp;&nbsp;</code>&emsp;&nbsp;<img align="absmiddle" src="https://img.shields.io/badge/JUnit5-25A162?style=flat-square&logo=junit5&logoColor=white" alt="JUnit5"/>&nbsp;<img align="absmiddle" src="https://img.shields.io/badge/JMeter-D22128?style=flat-square&logo=apachejmeter&logoColor=white" alt="JMeter"/>
+<code>Test&nbsp;&nbsp;&nbsp;</code>&emsp;&nbsp;<img align="absmiddle" src="https://img.shields.io/badge/JUnit5-25A162?style=flat-square&logo=junit5&logoColor=white" alt="JUnit5"/>&nbsp;&nbsp;<img align="absmiddle" src="https://img.shields.io/badge/JMeter-D22128?style=flat-square&logo=apachejmeter&logoColor=white" alt="JMeter"/>
 
 <br/>
 
@@ -116,9 +116,9 @@
 
 **프로그래머스 데브코스 심화**&emsp;<sub>2026.09–11</sub><br/>Spring AI와 MSA를 활용한 백엔드 개발
 
-**학점은행제 컴퓨터공학 학사과정**&emsp;<sub>2025.04 ~ 진행 중</sub><br/>데이터베이스 · 자료구조 · 알고리즘 · 운영체제 · 컴퓨터네트워크 등 23과목 이수
+<img src="assets/spacer.svg" width="1" height="34" align="absbottom" alt=""/>**학점은행제 컴퓨터공학 학사과정**&emsp;<sub>2025.04 ~ 진행 중</sub><br/>데이터베이스 · 자료구조 · 알고리즘 · 운영체제 · 컴퓨터네트워크 등 23과목 이수
 
-**프로젝트 기반 풀스택 개발자 취업캠프**&emsp;<sub>2025.01–08 · 더조은컴퓨터아카데미</sub><br/>Java · Spring Boot · Oracle 백엔드 개발, React 프론트엔드, AWS 배포
+<img src="assets/spacer.svg" width="1" height="34" align="absbottom" alt=""/>**프로젝트 기반 풀스택 개발자 취업캠프**&emsp;<sub>2025.01–08 · 더조은컴퓨터아카데미</sub><br/>Java · Spring Boot · Oracle 백엔드 개발, React 프론트엔드, AWS 배포
 
 <br/>
 
