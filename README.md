@@ -113,7 +113,7 @@ eehiuh@gmail.com
 
 **프로그래머스 데브코스 심화**&emsp;2026.09–11 · 344시간<br/>Spring AI와 MSA를 활용한 백엔드 개발
 
-<img src="assets/spacer.svg" width="1" height="34" align="absbottom" alt=""/>**학점은행제 컴퓨터공학 학사과정**&emsp;2025.04 - 진행 중<br/>데이터베이스 · 자료구조 · 알고리즘 · 운영체제 · 컴퓨터네트워크 등 23과목 이수
+<img src="assets/spacer.svg" width="1" height="34" align="absbottom" alt=""/>**학점은행제 컴퓨터공학 학사과정**&emsp;2025.04 - 진행 중<br/>자료구조, 알고리즘, 운영체제, 데이터베이스, 컴퓨터네트워크, 인터넷보안 외 21과목 이수
 
 <img src="assets/spacer.svg" width="1" height="34" align="absbottom" alt=""/>**프로젝트 기반 풀스택 개발자 취업캠프**&emsp;2025.01–08 · 1206시간<br/>Java · Spring Boot · Oracle 백엔드 개발, React 프론트엔드, AWS 배포
 
